@@ -1,0 +1,9 @@
+# Redirecciones de https://w3id.org/nutri-diabetes-mx/
+RewriteEngine on
+
+# Página del proyecto
+RewriteRule ^$ https://maricelabravo.github.io/nutri-diabetes-mx/ [R=302,L]
+
+# Ontologías: alimento, persona, plan
+RewriteRule ^(alimento|persona|plan)$ https://maricelabravo.github.io/nutri-diabetes-mx/$1.owl [R=303,L]
+RewriteRule ^(alimento|persona|plan)\.owl$ https://maricelabravo.github.io/nutri-diabetes-mx/$1.owl [R=303,L]
